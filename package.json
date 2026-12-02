@@ -1,0 +1,15 @@
+{
+  "name": "folio-materials-core",
+  "version": "0.1.0",
+  "description": "Offline material classification rules extracted from Folio",
+  "type": "module",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "exports": "./src/index.mjs",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/demo.mjs"
+  },
+  "files": ["src", "examples", "NOTICE"]
+}
